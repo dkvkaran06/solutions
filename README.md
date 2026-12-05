@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/dkvkaran06/solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2409-count-days-spent-together](https://github.com/dkvkaran06/solutions/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dkvkaran06/solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dkvkaran06/solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dkvkaran06/solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/dkvkaran06/solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Depth-First Search
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/dkvkaran06/solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3360-stone-removal-game](https://github.com/dkvkaran06/solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dkvkaran06/solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dkvkaran06/solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dkvkaran06/solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
